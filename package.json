@@ -44,12 +44,20 @@
       {
         "from": "resources/cosyvoice/python",
         "to": "cosyvoice/python",
-        "filter": ["**/*", "!**/__pycache__/**", "!**/joblib/test/**"]
+        "filter": [
+          "**/*",
+          "!**/__pycache__/**",
+          "!**/joblib/test/**"
+        ]
       },
       {
         "from": "resources/cosyvoice/repo",
         "to": "cosyvoice/repo",
-        "filter": ["**/*", "!**/.git/**", "!**/Matcha-TTS/data"]
+        "filter": [
+          "**/*",
+          "!**/.git/**",
+          "!**/Matcha-TTS/data"
+        ]
       }
     ],
     "mac": {
@@ -81,5 +89,6 @@
     "react-dom": "^19.3.0",
     "react-markdown": "^10.1.0",
     "remark-gfm": "^4.0.1"
-  }
+  },
+  "license": "GPL-3.0-only"
 }
